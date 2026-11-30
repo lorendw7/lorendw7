@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm lorendw7</h1>
 <p align="center"><strong>I learn by building systems from first principles.</strong></p>
 <p align="center">M.S. student &amp; Research Assistant at Kyushu University · Fukuoka, Japan · Expected graduation: March 2028</p>
-<p align="center"><strong>Selected for the 2026 WANC Best Paper Award</strong> · presentation at CANDAR 2026 required</p>
+<p align="center"><strong>2026 WANC Best Paper Award</strong> · CANDAR 2026</p>
 <p align="center">
   <a href="https://lorendw7.github.io/">Portfolio</a> &nbsp; / &nbsp;
   <a href="https://lorendw7.github.io/#now">Current work</a> &nbsp; / &nbsp;
@@ -55,7 +55,7 @@ The roadmap is part of the work, but it is not presented as finished code. [See 
 Investigating source-linked memory and user/laboratory isolation across model switches. The planned evaluation compares full history, rolling summaries, and retrieved memory for recall, corrections, provenance, and token costs; integration and evaluation remain future work.
 
 **[Per-Relation Reliability of LLM-Based Knowledge Graph Extraction](https://github.com/lorendw7/not-all-relations-are-equally-reliable)**  
-Selected for the **WANC Best Paper Award** at CANDAR 2026; presentation at the symposium is required and proceedings are forthcoming. A verification-first study on scientific abstracts, with data and reproduction code.
+Received the **WANC Best Paper Award** at CANDAR 2026 after presenting the paper at the symposium; proceedings are forthcoming. A verification-first study on scientific abstracts, with data and reproduction code.
 
 ### Languages & tools
 
