@@ -15,13 +15,13 @@ I'm Shandong He, a Research Assistant in Ono Laboratory at Kyushu University's R
 
 I move between storage engines, backend services, scientific computing, and local-first applications—usually by implementing the layer below the one I already understand. I care about explicit constraints, reproducible evidence, and documentation that says what is built **today**, not only what is planned.
 
-I'm open to research collaboration now and interested in full-time software engineering opportunities in Japan after graduation.
+I'm open to research collaboration now and interested in full-time software and AI engineering opportunities in Japan after graduation.
 
 ### On the workbench
 
 | Project | What exists today | Next milestone |
 | :--- | :--- | :--- |
-| **[Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge)** · RA research · [Project website](https://lorendw7.github.io/kyudai-llm-context-bridge/) | Localhost-only Go health endpoint and test; documented Go + Ollama + Python Mem0 OSS architecture and evaluation design. | Model switching, memory, persistence, authentication, and comparative evaluation on Genkai. |
+| **[Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge)** · RA research · [Project website](https://lorendw7.github.io/kyudai-llm-context-bridge/) | Go API with Bearer-token authentication, owner-scoped in-memory session endpoints (create, get, list), a model allowlist, and the turn state machine with idempotent-replay checks; documented Go + Ollama + Python Mem0 OSS architecture and evaluation design. | Turn processing, model switching, memory, persistence, and comparative evaluation on Genkai. |
 | **[NodePulse](https://github.com/lorendw7/nodepulse)** · Go / HTTP | Monitor and agent processes with configuration, request logs, health checks, signal handling, and infrastructure tests. | Heartbeat delivery, node registry, query API, and timeout classification. |
 | **[Tinyjson](https://github.com/lorendw7/Tinyjson)** · C++20 / CMake | An explicit model for the six JSON value types and a small executable foundation. | Tokenizer, recursive-descent parser, serializer, and broader tests. |
 | **[Deep Learning for Biology](https://github.com/lorendw7/Deep-Learning-For-Biology)** · Python / PyTorch | A pinned Windows CPU environment, notebook preparation, dependency checks, and pretrained ResNet compatibility tooling. | Run, compare, and document the book's chapter experiments. |
@@ -43,9 +43,9 @@ The roadmap is part of the work, but it is not presented as finished code. [See 
 
 ### More directions
 
+- **AI & LLM:** [LLM Forge](https://github.com/lorendw7/LLM-Forge) *(GPT-style model from scratch in PyTorch, book-based)* · [Knowledge Graph Generator](https://github.com/lorendw7/Knowledge-Graph-Generator) *(LangChain)* · [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) *(course-based learning project)* · [TripPilot](https://github.com/lorendw7/trippilot) *(RAG / agents / MCP, early stage)*
 - **Systems & low-level:** [MiniKV](https://github.com/lorendw7/MiniKV) *(foundation stage)* · [Mini API Gateway](https://github.com/lorendw7/Mini-API-Gateway) *(roadmap stage)* · [Thread Kitchen](https://github.com/lorendw7/Thread-kitchen) *(in progress)* · [OS in 1000 Lines](https://github.com/lorendw7/OS-in-1000-Lines)
 - **Backend & concurrency:** [StarTicket](https://github.com/lorendw7/Star-ticket) *(active development)* · [Life Preference](https://github.com/lorendw7/Life-Preference) · [FastAPI Media Hub](https://github.com/lorendw7/FastAPI-Media-Hub)
-- **AI & knowledge:** [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) *(course-based learning project)* · [Knowledge Graph Generator](https://github.com/lorendw7/Knowledge-Graph-Generator) · [LLM Forge](https://github.com/lorendw7/LLM-Forge)
 - **Local-first & interactive:** [Cadence](https://github.com/lorendw7/Cadence) *(in development)* · [FinLedger Pro](https://github.com/lorendw7/FinLedgerPro) · [Starry-Eyes](https://starry-eyes.vercel.app/) · [BalloonBarrage](https://github.com/lorendw7/BalloonBarrage) *(in development)*
 - **Structured practice:** [AtCoder Blue Project](https://github.com/lorendw7/atcoder-practice) · [CFD 12 Step](https://github.com/lorendw7/CFD_12_Step) · [Deep Learning for Biology](https://github.com/lorendw7/Deep-Learning-For-Biology)
 
