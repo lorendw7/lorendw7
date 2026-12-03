@@ -17,6 +17,7 @@ I study how reliable language models are, and I build software, from LLM applica
 
 - [LLM Forge](https://github.com/lorendw7/LLM-Forge) · a GPT-style model built from scratch in PyTorch, following a book
 - [First Agent](https://github.com/lorendw7/First_Agent) · a beginner local RAG program with Ollama and Chroma
+- [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) · a language-learning agent with LangGraph, Ollama, and MCP, built while following a course (in progress)
 - [Knowledge Graph Generator](https://github.com/lorendw7/Knowledge-Graph-Generator) · turns text into a knowledge graph with LangChain
 - [Goat Notes](https://github.com/lorendw7/Goat-Notes) · a notes app that answers questions about your notes with DeepSeek
 
