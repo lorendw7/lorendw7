@@ -23,7 +23,7 @@ I study how reliable language models are, and I build software, from LLM applica
 
 **Software**
 
-- [Cadence](https://github.com/lorendw7/Cadence) · a local planner in Flutter, in early development ([concept site](https://lorendw7.github.io/Cadence/)) · selected for Kyushu University's QREC Idea Challenge 2nd. Funded by the Kyushu University Foundation. Sponsored by Robert T. Huang Entrepreneurship center QREC of Kyushu University
+- [Cadence](https://github.com/lorendw7/Cadence) · a local planner in Flutter, in early development ([concept site](https://lorendw7.github.io/Cadence/)) · selected for Kyushu University's QREC Idea Challenge 2nd. This project is supported by the Kyushu University Fund. Endorsed by the Robert T. Huang Entrepreneurship Center of Kyushu University (QREC)
 - [PatientFlow Cloud](https://github.com/lorendw7/PatientFlow-Cloud) · Java / Spring Boot microservices with gRPC, Kafka, and JWT
 - [Inkline](https://github.com/lorendw7/inkline) · sign PDFs in the browser, files stay on your device ([live app](https://lorendw7.github.io/inkline/))
 - [Agent Skills Manager](https://github.com/lorendw7/Agent-Skills-Manager) · full-stack app with Next.js and PostgreSQL
