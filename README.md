@@ -9,7 +9,7 @@ I study how reliable language models are, and I build software, from LLM applica
 - **[Per-Relation Reliability of LLM-Based Knowledge Graph Extraction](https://github.com/lorendw7/not-all-relations-are-equally-reliable)** · **WANC Best Paper Award**, CANDAR 2026
   Which relations LLMs extract reliably from scientific abstracts, checked against human judgments and two LLM judges. Data and code included.
 - **[Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge)** · in progress
-  Keeping useful context when switching between language models. Built so far: a Go API with authentication, owner-scoped sessions, a model allowlist, and a turn state machine. Next: switching between test models.
+  Keeping useful context when switching between language models. Built so far: a Go API with authentication, owner-scoped sessions, a model allowlist, a turn state machine, atomic admission of concurrent turns, and a bounded executor with deadlines and cancellation, tested with synthetic models. Not built yet: turns over HTTP, real models, and persistence.
 
 ## Projects
 
@@ -27,7 +27,7 @@ I study how reliable language models are, and I build software, from LLM applica
 - [PatientFlow Cloud](https://github.com/lorendw7/PatientFlow-Cloud) · Java / Spring Boot microservices with gRPC, Kafka, and JWT
 - [Inkline](https://github.com/lorendw7/inkline) · sign PDFs in the browser, files stay on your device ([live app](https://lorendw7.github.io/inkline/))
 - [Agent Skills Manager](https://github.com/lorendw7/Agent-Skills-Manager) · full-stack app with Next.js and PostgreSQL
-- [Procmon](https://github.com/lorendw7/Procmon) · a small `top`-like Linux process monitor in C
+- [Procmon](https://github.com/lorendw7/Procmon) · a small `top`-like Linux process monitor in C (a completed fill-in exercise)
 
 More projects and current work are on my [portfolio](https://lorendw7.github.io/#now).
 
