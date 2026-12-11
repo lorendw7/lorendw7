@@ -1,42 +1,50 @@
-# Hi there 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Shandong He. Kyushu University, Fukuoka, Japan. LLM evaluation and software engineering.">
+</p>
 
-I study how reliable language models and agents are, and how to evaluate them. I also build software, from LLM applications to backend services.
+<p align="center">
+  <a href="https://lorendw7.github.io/"><b>Portfolio</b></a> ·
+  <a href="https://github.com/lorendw7/not-all-relations-are-equally-reliable"><b>Award-winning paper</b></a> ·
+  <a href="https://github.com/lorendw7/kyudai-llm-context-bridge"><b>Context Bridge</b></a>
+</p>
 
-**Portfolio:** [lorendw7.github.io](https://lorendw7.github.io/)
-
-## Work
-
-- **Independent Consultant, GADE UNION** · May 2026 – now
-  Quality checks and delivery of tasks for a scientific agent benchmark: Docker environments and deterministic graders, plus automated checks for leaked answers and for graders that pass wrong answers.
+I'm a master's student and research assistant at Kyushu University, finishing in March 2028. I measure how reliable LLM outputs are, and I build the software around them.
 
 ## Research
 
-- **[Per-Relation Reliability of LLM-Based Knowledge Graph Extraction](https://github.com/lorendw7/not-all-relations-are-equally-reliable)** · **WANC Best Paper Award**, CANDAR 2026
-  Which relations LLMs extract reliably from scientific abstracts, checked against human judgments and two LLM judges. Data and code included.
-- **[Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge)** · in progress
-  Keeping useful context when switching between language models. Built so far: a Go API with authentication, owner-scoped sessions, a model allowlist, a turn state machine, atomic admission of concurrent turns, and a bounded executor with deadlines and cancellation, tested with synthetic models. Not built yet: turns over HTTP, real models, and persistence.
+**[Per-Relation Reliability of LLM-Based Knowledge Graph Extraction](https://github.com/lorendw7/not-all-relations-are-equally-reliable)** · first author · **WANC Best Paper Award**, CANDAR 2026\
+Two GPT-4.1 models extracted six relation types from 200 arXiv abstracts, and I labeled 360 of the triples by hand without knowing which model produced them. Accuracy varied by relation, from 45% to 75% (65% overall). Two LLM judges agreed with each other 91% of the time, but they accepted about 90% of the triples where I accepted 65%. Data and code are in the repository.
+
+## Experience
+
+**Research Assistant, Kyushu University** · Ono Laboratory · now\
+I'm building [Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge), a Go service (standard library only) that keeps a conversation's context when users switch between LLMs. I wrote the core logic: owner-scoped sessions, a turn state machine with idempotent replay, atomic admission of concurrent turns, and a bounded worker pool with deadlines and cancellation. Switching A → B → A in one session works with test models; real models and persistence are not built yet. An AI assistant writes most of the tests.
+
+**Independent Consultant, GADE UNION** · May 2026 – now · remote\
+Quality checks and delivery of tasks for a scientific-research agent benchmark: Docker environments, deterministic graders, and automated checks for leaked answers and for graders that pass wrong answers. I designed the checks and verified the results; an AI coding assistant wrote most of the code.
 
 ## Projects
 
-**AI & LLM**
+| Project | What it is | Who wrote it |
+| --- | --- | --- |
+| [Inkline](https://github.com/lorendw7/inkline) · [live app](https://lorendw7.github.io/inkline/) | Sign PDFs in the browser; the file never leaves your device | I designed and built it |
+| [Gitlet](https://lorendw7.github.io/project-notes.html#gitlet) | A small Git in Java, from UC Berkeley's CS61B | I wrote all the commands; the course gave the spec. The source stays private under the course's rules |
+| [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) | A LangGraph language-learning agent with an automated evaluation (50/60 → 60/60 fully correct runs after fixes), FastAPI, Docker, and CI | The agent came from a JetBrains course. An AI coding assistant wrote the extensions; I set the plan |
+| [Procmon](https://github.com/lorendw7/Procmon) | A `top`-like Linux process monitor in C | A fill-in exercise: an AI assistant gave the skeleton, and I wrote the `/proc` parsing and the CPU formula |
+| [Cadence](https://github.com/lorendw7/Cadence) | A planner app, built while learning Flutter (early stage) | I set the rules and wrote the task model and saving logic; an AI assistant wrote the rest |
+| [Handloop](https://github.com/lorendw7/handloop) | A bug-fixing coding agent with a hand-written loop, compared with a LangGraph baseline on 30 tasks | In progress, no results yet. I write the loop; an AI assistant wrote the tasks, scorer, and baseline |
+| [LLM Forge](https://github.com/lorendw7/LLM-Forge) | A GPT-style model in PyTorch | Following the book *Build a Large Language Model (From Scratch)* |
 
-- **Handloop** (not public yet) · a bug-fixing coding agent with a hand-written loop, measured against a LangGraph baseline on 30 tasks with hidden tests. The loop is in progress; no results yet
-- [LLM Forge](https://github.com/lorendw7/LLM-Forge) · a GPT-style model built from scratch in PyTorch, following a book
-- [First Agent](https://github.com/lorendw7/First_Agent) · a beginner local RAG program with Ollama and Chroma
-- [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) · a course-based LangGraph agent I extended with an evaluation (50/60 → 60/60 fully correct runs after fixes), an Ollama/Gemini switch, a FastAPI service, Docker, and CI tests
-- [Knowledge Graph Generator](https://github.com/lorendw7/Knowledge-Graph-Generator) · turns text into a knowledge graph with LangChain
-- [Goat Notes](https://github.com/lorendw7/Goat-Notes) · a notes app that answers questions about your notes with DeepSeek
+Cadence was selected for Kyushu University's QREC Idea Challenge 2nd in December 2026. This project is supported by the Kyushu University Fund. Endorsed by the Robert T. Huang Entrepreneurship Center of Kyushu University (QREC)
 
-**Software**
+Built by following a tutorial or course: [PatientFlow Cloud](https://github.com/lorendw7/PatientFlow-Cloud), [Agent Skills Manager](https://github.com/lorendw7/Agent-Skills-Manager), [Life Preference](https://github.com/lorendw7/Life-Preference), [First Agent](https://github.com/lorendw7/First_Agent).
 
-- [Cadence](https://github.com/lorendw7/Cadence) · a local planner in Flutter, in early development ([concept site](https://lorendw7.github.io/Cadence/)) · selected for Kyushu University's QREC Idea Challenge 2nd. This project is supported by the Kyushu University Fund. Endorsed by the Robert T. Huang Entrepreneurship Center of Kyushu University (QREC)
-- [PatientFlow Cloud](https://github.com/lorendw7/PatientFlow-Cloud) · Java / Spring Boot microservices with gRPC, Kafka, and JWT
-- [Inkline](https://github.com/lorendw7/inkline) · sign PDFs in the browser, files stay on your device ([live app](https://lorendw7.github.io/inkline/))
-- [Agent Skills Manager](https://github.com/lorendw7/Agent-Skills-Manager) · full-stack app with Next.js and PostgreSQL
-- [Procmon](https://github.com/lorendw7/Procmon) · a small `top`-like Linux process monitor in C (a completed fill-in exercise)
+## Skills
 
-More projects and current work are on my [portfolio](https://lorendw7.github.io/#now).
+**Programming:** Python · Go · Java · C/C++ · TypeScript\
+**AI and data:** LLM evaluation (human labels, LLM-as-judge, Cohen's κ) · PyTorch · NumPy · Pandas\
+**Backend and tools:** Linux · Docker · Git · Spring Boot · PostgreSQL · React
 
-## Tools
+## Languages
 
-Python · Go · Java · C/C++ · TypeScript · PyTorch · Spring Boot · React · Docker · Linux
+Chinese (native) · English (TOEFL iBT 83) · Japanese (elementary, N5–N4 level; taking classes)
