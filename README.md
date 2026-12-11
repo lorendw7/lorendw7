@@ -1,8 +1,13 @@
 # Hi there 👋
 
-I study how reliable language models are, and I build software, from LLM applications to backend services.
+I study how reliable language models and agents are, and how to evaluate them. I also build software, from LLM applications to backend services.
 
 **Portfolio:** [lorendw7.github.io](https://lorendw7.github.io/)
+
+## Work
+
+- **Independent Consultant, GADE UNION** · May 2026 – now
+  Quality checks and delivery of tasks for a scientific agent benchmark: Docker environments and deterministic graders, plus automated checks for leaked answers and for graders that pass wrong answers.
 
 ## Research
 
@@ -15,6 +20,7 @@ I study how reliable language models are, and I build software, from LLM applica
 
 **AI & LLM**
 
+- **Handloop** (not public yet) · a bug-fixing coding agent with a hand-written loop, measured against a LangGraph baseline on 30 tasks with hidden tests. The loop is in progress; no results yet
 - [LLM Forge](https://github.com/lorendw7/LLM-Forge) · a GPT-style model built from scratch in PyTorch, following a book
 - [First Agent](https://github.com/lorendw7/First_Agent) · a beginner local RAG program with Ollama and Chroma
 - [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) · a course-based LangGraph agent I extended with an evaluation (50/60 → 60/60 fully correct runs after fixes), an Ollama/Gemini switch, a FastAPI service, Docker, and CI tests
