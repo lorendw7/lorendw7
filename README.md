@@ -35,7 +35,7 @@ Quality checks and delivery of tasks for a scientific-research agent benchmark: 
 | [Handloop](https://github.com/lorendw7/handloop) | A bug-fixing coding agent with a hand-written loop, compared with a LangGraph baseline on 30 tasks | In progress, no results yet. I write the loop; an AI assistant wrote the tasks, scorer, and baseline |
 | [LLM Forge](https://github.com/lorendw7/LLM-Forge) | A GPT-style model in PyTorch | Following the book *Build a Large Language Model (From Scratch)* |
 
-Cadence was selected for Kyushu University's QREC Idea Challenge 2nd in December 2026. This project is supported by the Kyushu University Fund. Endorsed by the Robert T. Huang Entrepreneurship Center of Kyushu University (QREC)
+Cadence was selected in the 2nd round of Kyushu University's QREC Idea Challenge in December 2026 (a program selection, not a prize). This project is supported by the Kyushu University Fund. Endorsed by the Robert T. Huang Entrepreneurship Center of Kyushu University (QREC)
 
 Built by following a tutorial or course: [PatientFlow Cloud](https://github.com/lorendw7/PatientFlow-Cloud), [Agent Skills Manager](https://github.com/lorendw7/Agent-Skills-Manager), [Life Preference](https://github.com/lorendw7/Life-Preference), [First Agent](https://github.com/lorendw7/First_Agent).
 
