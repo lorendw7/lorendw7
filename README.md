@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://lorendw7.github.io/"><b>Portfolio</b></a> ·
   <a href="https://github.com/lorendw7/not-all-relations-are-equally-reliable"><b>Award-winning paper</b></a> ·
-  <a href="https://github.com/lorendw7/kyudai-llm-context-bridge"><b>Context Bridge</b></a>
+  <a href="https://github.com/lorendw7/kyudai-llm-context-bridge"><b>Context Bridge</b></a> ·
+  <a href="https://github.com/lorendw7/handloop"><b>Handloop</b></a>
 </p>
 
 I'm a master's student and research assistant at Kyushu University, finishing in March 2028. I measure how reliable LLM outputs are, and I build the software around them.
@@ -27,12 +28,12 @@ Quality checks and delivery of tasks for a scientific-research agent benchmark: 
 
 | Project | What it is | Who wrote it |
 | --- | --- | --- |
+| [Handloop](https://github.com/lorendw7/handloop) | A bug-fixing coding agent with a hand-written loop (no framework), measured on 30 tasks with hidden tests. Both it and a LangGraph baseline fixed 40%; a finish check that refuses "done" until the tests pass raised it to 57%, and the model's thinking mode to 66% at about ten times the time | I wrote the loop and its four features by hand; an AI assistant wrote the tools, tasks, scorer, and baseline |
 | [Inkline](https://github.com/lorendw7/inkline) · [live app](https://lorendw7.github.io/inkline/) | Sign PDFs in the browser; the file never leaves your device | I designed and built it |
 | [Gitlet](https://lorendw7.github.io/project-notes.html#gitlet) | A small Git in Java, from UC Berkeley's CS61B | I wrote all the commands; the course gave the spec. The source stays private under the course's rules |
 | [LingoGraph Agent](https://github.com/lorendw7/LingoGraph-Agent) | A LangGraph language-learning agent with an automated evaluation (50/60 → 60/60 fully correct runs after fixes), FastAPI, Docker, and CI | The agent came from a JetBrains course. An AI coding assistant wrote the extensions; I set the plan |
 | [Procmon](https://github.com/lorendw7/Procmon) | A `top`-like Linux process monitor in C | A fill-in exercise: an AI assistant gave the skeleton, and I wrote the `/proc` parsing and the CPU formula |
 | [Cadence](https://github.com/lorendw7/Cadence) | A planner app, built while learning Flutter (early stage) | I set the rules and wrote the task model and saving logic; an AI assistant wrote the rest |
-| [Handloop](https://github.com/lorendw7/handloop) | A bug-fixing coding agent with a hand-written loop, compared with a LangGraph baseline on 30 tasks | In progress, no results yet. I write the loop; an AI assistant wrote the tasks, scorer, and baseline |
 | [LLM Forge](https://github.com/lorendw7/LLM-Forge) | A GPT-style model in PyTorch | Following the book *Build a Large Language Model (From Scratch)* |
 
 Cadence was selected in the 2nd round of Kyushu University's QREC Idea Challenge in December 2026 (a program selection, not a prize). This project is supported by the Kyushu University Fund. Endorsed by the Robert T. Huang Entrepreneurship Center of Kyushu University (QREC)
@@ -42,7 +43,7 @@ Built by following a tutorial or course: [PatientFlow Cloud](https://github.com/
 ## Skills
 
 **Programming:** Python · Go · Java · C/C++ · TypeScript\
-**AI and data:** LLM evaluation (human labels, LLM-as-judge, Cohen's κ) · PyTorch · NumPy · Pandas\
+**AI and data:** LLM evaluation (human labels, LLM-as-judge, Cohen's κ) · agent loops and tool calling · PyTorch · NumPy · Pandas\
 **Backend and tools:** Linux · Docker · Git · Spring Boot · PostgreSQL · React
 
 ## Languages
