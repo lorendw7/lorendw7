@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Shandong He. Kyushu University, Fukuoka, Japan. LLM evaluation and software engineering.">
+  <img src="assets/header.svg" width="100%" alt="lorendw7. Kyushu University, Fukuoka, Japan. LLM evaluation and software engineering.">
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@ Two GPT-4.1 models extracted six relation types from 200 arXiv abstracts, and I 
 **Research Assistant, Kyushu University** · Ono Laboratory · now\
 I'm building [Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge), a Go service (standard library only) that keeps a conversation's context when users switch between LLMs. I wrote the core logic: owner-scoped sessions, a turn state machine with idempotent replay, atomic admission of concurrent turns, and a bounded worker pool with deadlines and cancellation. Switching A → B → A in one session works with test models; real models and persistence are not built yet. An AI assistant writes most of the tests.
 
-**Independent Consultant, GADE UNION** · May 2026 – now · remote\
-Quality checks and delivery of tasks for a scientific-research agent benchmark: Docker environments, deterministic graders, and automated checks for leaked answers and for graders that pass wrong answers. I designed the checks and verified the results; an AI coding assistant wrote most of the code.
+**AI Evaluation Intern (part-time), GADE UNION** · May 2026 – now · remote\
+Quality checks and delivery of tasks for a scientific-research agent benchmark: 129 task packages built from 149 screened expert submissions, each with a Docker environment and a deterministic grader, plus 24 check scripts for leaked answers, hidden output formats, and graders that pass wrong answers (one sweep found and fixed hidden output formats in 30 of 57 delivered packages). I designed the checks and verified the results; an AI coding assistant wrote most of the code.
 
 ## Projects
 
