@@ -14,8 +14,9 @@ I'm a master's student and research assistant at Kyushu University, finishing in
 ## Research and experience
 
 - **[Per-Relation Reliability of LLM-Based Knowledge Graph Extraction](https://github.com/lorendw7/not-all-relations-are-equally-reliable)** · first author · **WANC Best Paper Award**, CANDAR 2026. I hand-labeled 360 triples that two GPT-4.1 models extracted from arXiv abstracts. Accuracy ranged from 45% to 75% by relation type, and two LLM judges accepted about 90% of the triples where I accepted 65%.
+- **Two papers as co-first author**, from my internship at GADE UNION: a robot-learning paper on learning from another arm's demonstrations (under review), and a vibe-coding benchmark, where a coding agent writes a whole program from a written specification and is graded only on what the program does (in preparation).
 - **Research Assistant, Kyushu University** · Nov 2026 – now. I'm building [Kyudai LLM Context Bridge](https://github.com/lorendw7/kyudai-llm-context-bridge), a Go service that keeps a conversation's context when users switch between LLMs. It works with test models; real models and persistence are not built yet.
-- **Intern, GADE UNION** · May 2026 – now · remote. Two research projects: a vibe-coding benchmark, where a coding agent writes a whole program from a written specification and is graded only on what the program does (co-first author, paper in preparation); and a robot-learning paper on learning from another arm's demonstrations (co-first author, under review).
+- **Intern, GADE UNION** · May 2026 – now · remote. Research for the two papers above; I also built task packages for an agent benchmark.
 
 ## Projects
 
